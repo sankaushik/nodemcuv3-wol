@@ -1,0 +1,19 @@
+# Build output (compiled firmware contains your secrets)
+firmware/.pio/
+.pio/
+
+# Secrets: never commit
+firmware/include/secrets.h
+firmware/include/secrets.h.*
+*.env
+!*.env.example
+
+# Editors / OS / Python
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+__pycache__/
+*.pyc
+*.bak
