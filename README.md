@@ -133,3 +133,7 @@ Then follow the **[User Manual](docs/USER_MANUAL.md)** for these steps:
 **v1.0:** working and tested. Wakes a PC from shutdown and from sleep, and
 suspends and powers it off. Next is **Phase 2**: an external push button and
 LEDs, as a step towards a properly housed device (see the roadmap).
+
+## License
+
+[MIT](LICENSE) © 2026 Sandeep Kaushik
