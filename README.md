@@ -14,7 +14,10 @@ down). The remote pings the PC to find out; it doesn't just remember the last
 button press.
 
 **Version 1.0 needs no soldering:** it uses only the NodeMCU's own FLASH button
-and blue LED. Plug the board into any USB power source and it works.
+and blue LED. Plug the board into any USB power source and it works. A
+[3D-printable case](Case_3D_Print/) presses the FLASH button through the lid.
+
+<p align="center"><img src="Case_3D_Print/case-render.png" alt="wol-remote in its 3D-printed case" width="480"></p>
 
 ---
 
@@ -68,6 +71,7 @@ and blue LED. Plug the board into any USB power source and it works.
 | Target PC | Linux with systemd (tested on Ubuntu 24.04). Wired Ethernet with Wake-on-LAN enabled in the BIOS |
 | 2.4 GHz Wi-Fi | The ESP8266 can't join 5 GHz networks |
 | Build machine | [PlatformIO Core](https://platformio.org/install/cli) (`pipx install platformio`) |
+| Case (optional) | 3D printer. Files in [`Case_3D_Print/`](Case_3D_Print/) |
 
 ## Quick start
 
@@ -102,6 +106,7 @@ Then follow the **[User Manual](docs/USER_MANUAL.md)** for these steps:
 | [docs/DEVELOPER_GUIDE.md](docs/DEVELOPER_GUIDE.md) | Architecture, code layout, building, the agent API, testing, releasing |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | Planned phases: external button and LEDs, enclosure, battery, hardening |
 | [docs/IDEAS.md](docs/IDEAS.md) | Feature backlog for homelab use |
+| [Case_3D_Print/README.md](Case_3D_Print/README.md) | Printing and assembling the case |
 
 ## Repository layout
 
@@ -116,6 +121,7 @@ Then follow the **[User Manual](docs/USER_MANUAL.md)** for these steps:
 │   ├── wol-agent.service      hardened systemd unit
 │   ├── wol-agent.env.example  configuration template
 │   └── install.sh             install / update / --uninstall
+├── Case_3D_Print/             3D-printable case (3MF) and renders
 └── docs/
 ```
 

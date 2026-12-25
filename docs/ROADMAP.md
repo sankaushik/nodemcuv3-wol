@@ -11,6 +11,8 @@
       overlays
 - [x] Last command kept in RTC memory, OTA updates, serial test console
 - [x] Uses only the parts already on the board: FLASH button, blue LED
+- [x] 3D-printed three-part case (tray, lid, FLASH plunger):
+      [`Case_3D_Print/`](../Case_3D_Print/)
 
 ## Phase 2: external button and LEDs
 
@@ -28,11 +30,11 @@ Goal: controls that can be mounted in a case.
       separate LEDs
 - [ ] Keep D1 and D2 free for an I²C display or sensor
 
-## Phase 3: enclosure
+## Phase 3: enclosure for the external controls
 
-- [ ] Measure the board with calipers (v3 clones differ by about 1 mm)
-- [ ] Parametric OpenSCAD case: USB cutout, button cap, LED windows or light
-      pipes, antenna end kept clear of metal
+- [x] v1 case for the bare board (FLASH plunger), shipped with v1.0
+- [ ] Case revision for Phase 2: panel button, LED windows or light pipes,
+      antenna end kept clear of metal
 - [ ] Mounting: desk stand, wall keyholes, or a 10" rack panel
 
 ## Phase 4: battery (LiPo)

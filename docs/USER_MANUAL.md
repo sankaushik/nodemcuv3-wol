@@ -170,6 +170,11 @@ A burst of garbage characters right after a reset is normal. The chip's
 built-in bootloader prints at 74880 baud. (A "Use 9600 bps" note printed on
 some boards applies to their factory firmware, not to this one.)
 
+### 5.1 Optional: put it in the case
+Print and assemble the case in [`Case_3D_Print/`](../Case_3D_Print/README.md) **after** the first
+flash. The lid's plunger presses FLASH, so every gesture below works through the case.
+The RST button is covered: use the 10 s hold, or unplug and plug in again, to restart.
+
 ## 6. First test (dry run), then go live
 
 In the serial monitor:
